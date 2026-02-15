@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ka">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe Mziuri | Reimagined Branding</title>
+    <meta name="description"
+        content="A social enterprise cafe in the heart of Mziuri Park, Tbilisi. Healthy food, community space, and inclusive environment.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Noto+Sans+Georgian:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header id="main-header">
+        <nav class="container">
+            <div class="logo">
+                <span class="logo-text">Cafe <span class="brand-accent">Mziuri</span></span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#about" data-i18n="nav_story">Our Story</a></li>
+                <li><a href="#menu" data-i18n="nav_menu">Menu</a></li>
+                <li><a href="#space" data-i18n="nav_space">The Space</a></li>
+                <li><a href="#contact" data-i18n="nav_visit">Visit Us</a></li>
+            </ul>
+
+            <div class="header-actions">
+                <div class="lang-switcher">
+                    <button class="lang-btn" data-lang="en">EN</button>
+                    <button class="lang-btn active" data-lang="ka">KA</button>
+                </div>
+                <div class="nav-cta">
+                    <a href="#contact" class="btn btn-primary" data-i18n="nav_book">Book a Table</a>
+                </div>
+            </div>
+
+            <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </nav>
+
+        <!-- Mobile Menu Overlay -->
+        <div class="mobile-menu">
+            <ul class="mobile-nav-links">
+                <li><a href="#about" data-i18n="nav_story">Our Story</a></li>
+                <li><a href="#menu" data-i18n="nav_menu">Menu</a></li>
+                <li><a href="#space" data-i18n="nav_space">The Space</a></li>
+                <li><a href="#contact" data-i18n="nav_visit">Visit Us</a></li>
+            </ul>
+            <div class="mobile-lang-switcher">
+                <button class="lang-btn" data-lang="en">EN</button>
+                <button class="lang-btn active" data-lang="ka">KA</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="container hero-content">
+                <h1 class="fade-in" data-i18n="hero_h1">A Sanctuary of <br><span class="highlight">Kindness &
+                        Flavor</span></h1>
+                <p class="fade-in delay-1" data-i18n="hero_p">Nestled in the heart of Mziuri Park, we are more than a
+                    cafe. We are a social
+                    enterprise dedicated to community, inclusivity, and the art of healthy living.</p>
+                <div class="hero-btns fade-in delay-2">
+                    <a href="#menu" class="btn btn-primary" data-i18n="hero_explore">Explore Menu</a>
+                    <a href="#about" class="btn btn-outline" data-i18n="hero_mission">Our Mission</a>
+                </div>
+            </div>
+            <div class="hero-bg-accent"></div>
+            <div class="hero-sun"></div>
+        </section>
+
+        <section id="stats" class="container">
+            <div class="stat-item">
+                <span class="stat-number">100%</span>
+                <span class="stat-label" data-i18n="stat_1">Profits to Mziuri Park</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">Braille</span>
+                <span class="stat-label" data-i18n="stat_2">Inclusive Menus</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">Fresh</span>
+                <span class="stat-label" data-i18n="stat_3">Organic Ingredients</span>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="container grid">
+                <div class="about-image">
+                    <div class="image-placeholder"
+                        style="background-image: url('https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&q=80&w=1000');">
+                    </div>
+                </div>
+                <div class="about-text">
+                    <span class="section-tag" data-i18n="section_tag_about">Since 2016</span>
+                    <h2 data-i18n="about_h2">A Space for Everyone</h2>
+                    <p data-i18n="about_p1">Cafe Mziuri was born from a desire to revitalize one of Tbilisi's most
+                        beloved parks. As a social
+                        enterprise, every cup of coffee and every meal served contributes directly to the maintenance
+                        and development of Mziuri Park.</p>
+                    <p data-i18n="about_p2">We pride ourselves on being a truly inclusive space — from our Braille menus
+                        for the visually
+                        impaired to our parent-friendly facilities and pet-friendly atmosphere.</p>
+                    <a href="#" class="text-link" data-i18n="about_link">Learn more about our social impact →</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu">
+            <div class="container">
+                <div class="section-header">
+                    <h2 data-i18n="menu_h2">Nourishment for the Soul</h2>
+                    <p data-i18n="menu_p">Our kitchen celebrates modern culinary techniques with a focus on health and
+                        sustainability.</p>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-card">
+                        <div class="card-img"
+                            style="background-image: url('https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&q=80&w=800');">
+                        </div>
+                        <div class="card-content">
+                            <h3 data-i18n="menu_item1_h3">Vibrant Greens</h3>
+                            <p data-i18n="menu_item1_p">Locally sourced organic vegetables with our signature
+                                honey-lemon dressing.</p>
+                            <span class="price">₾18</span>
+                        </div>
+                    </div>
+                    <div class="menu-card highlighted">
+                        <div class="card-img"
+                            style="background-image: url('https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&q=80&w=800');">
+                        </div>
+                        <div class="card-content">
+                            <span class="badge" data-i18n="mon_spec">Monday Special</span>
+                            <h3 data-i18n="menu_item2_h3">Meat Free Joy</h3>
+                            <p data-i18n="menu_item2_p">Our tribute to sustainability. A diverse plant-based feast every
+                                Monday.</p>
+                            <span class="price">₾22</span>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <div class="card-img"
+                            style="background-image: url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&q=80&w=800');">
+                        </div>
+                        <div class="card-content">
+                            <h3 data-i18n="menu_item3_h3">Artisan Brews</h3>
+                            <p data-i18n="menu_item3_p">Socially responsible coffee beans roasted to perfection by our
+                                baristas.</p>
+                            <span class="price">₾8</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="center-btn">
+                    <a href="#" class="btn btn-secondary" data-i18n="menu_btn">View Full Menu</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="impact">
+            <div class="container grid">
+                <div class="impact-content">
+                    <div class="impact-bg-leaf leaf-1" style="--rot: 45deg;">🌿</div>
+                    <div class="impact-bg-leaf leaf-2" style="--rot: -20deg;">🍃</div>
+                    <span class="section-tag" data-i18n="impact_tag">Our Impact</span>
+                    <h2 data-i18n="impact_h2">More Than Just Coffee</h2>
+                    <p data-i18n="impact_p">Every lari you spend at Cafe Mziuri goes back into the soil of the park we
+                        call home. Since our
+                        opening, we have funded over 15 park improvement projects and hosted 200+ free educational
+                        events.</p>
+                    <div class="impact-grid">
+                        <div class="impact-card">
+                            <h4>200+</h4>
+                            <p data-i18n="impact_c1">Free Events</p>
+                        </div>
+                        <div class="impact-card">
+                            <h4>15</h4>
+                            <p data-i18n="impact_c2">Park Projects</p>
+                        </div>
+                        <div class="impact-card">
+                            <h4>100%</h4>
+                            <p data-i18n="impact_c3">Profit Reinvested</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="impact-visual-creative">
+                    <div class="impact-sphere">
+                        <div class="sphere-core"></div>
+                        <div class="sphere-orbit">
+                            <div class="orbit-item" title="Community"><span class="icon">👥</span></div>
+                            <div class="orbit-item" title="Nature"><span class="icon">🌿</span></div>
+                            <div class="orbit-item" title="Education"><span class="icon">📚</span></div>
+                            <div class="orbit-item" title="Inclusion"><span class="icon">♿</span></div>
+                        </div>
+                        <div class="sphere-deco"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials">
+            <div class="container text-center">
+                <h2 data-i18n="test_h2">Voices from the Park</h2>
+                <div class="testimonial-slider">
+                    <div class="testimonial-item">
+                        <p data-i18n="test_q">"The most inclusive and warm atmosphere in Tbilisi. Their commitment to
+                            the park is
+                            inspiring."</p>
+                        <span class="author" data-i18n="test_a">— Ana, Regular Guest</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="community" class="dark-section">
+            <div class="container text-center">
+                <h2 data-i18n="comm_h2">A Hub for Culture & Growth</h2>
+                <p data-i18n="comm_p">We host civic activists, emerging artists, and educational initiatives. Our space
+                    is your canvas for
+                    positive change.</p>
+                <div class="event-slider">
+                    <!-- Event items would go here -->
+                    <div class="upcoming-event">
+                        <span class="date" data-i18n="event_date">Next Saturday</span>
+                        <h3 data-i18n="event_h3">Art in the Park: Pop-up Exhibition</h3>
+                        <p data-i18n="event_p">Supporting local emerging artists in an open-air setting.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="main-footer">
+        <div class="container grid">
+            <div class="footer-info">
+                <h3>Cafe <span class="brand-accent">Mziuri</span></h3>
+                <p>Mziuri Park, Tbilisi, Georgia</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">FB</a>
+                    <a href="#" aria-label="Instagram">IG</a>
+                </div>
+            </div>
+            <div class="footer-links" id="footer-nav">
+                <h4 data-i18n="nav_explore">Explore</h4>
+                <ul>
+                    <li><a href="#about" data-i18n="nav_story">Story</a></li>
+                    <li><a href="#menu" data-i18n="nav_menu">Menu</a></li>
+                    <li><a href="#community" data-i18n="nav_events">Events</a></li>
+                    <li><a href="#impact" data-i18n="nav_impact">Social Impact</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <p>Email: hello@cafemziuri.ge</p>
+                <p>Phone: +995 32 2XX XXXX</p>
+                <p>Open Daily: 10:00 - 22:00</p>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2026 Cafe Mziuri. A Social Enterprise.</p>
+            <p>Designed with care for the community.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
